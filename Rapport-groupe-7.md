@@ -5,7 +5,7 @@ Le consepte est tres symple. Une distance sera afficher sur l'écran LCD, le pre
 Le but étant d'avoir plus de points que le joueur adverse.
 
 ## Cahier des charge : 
-liens vers le cahier des charges.
+liens vers le [cahier des charges](https://github.com/Eliott-web/Made_in_china/wiki/cdc).
 
 ## circuit imprimé et cablage : 
 
