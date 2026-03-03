@@ -8,6 +8,18 @@ Le but étant d'avoir plus de points que le joueur adverse.
 liens vers le [cahier des charges](https://github.com/Eliott-web/Made_in_china/wiki/cdc).
 
 ## circuit imprimé et cablage : 
+### PCB
+Pour les câblages de la PCB, nous avions commencé à faire des tests, surtout sur le capteur de distance et l'écran LCD. Mais après s'être rendu compte que de nombreux câblages et codes étaient disponibles dans les slides du cours, nous avons préféré utiliser ceux du cours. Nous n'avons donc pas testé les câblages mais ils sont sûrs et nous avons fait attention à les respecter.
+<img width="785" height="856" alt="image" src="https://github.com/user-attachments/assets/8d10c088-acfe-419d-92d0-5e0ef6ddead6" />
+
+### Ecran LCD
+<img width="897" height="518" alt="image" src="https://github.com/user-attachments/assets/41e936ac-4a8e-4aa6-92ec-caf64db35ad3" />
+
+### double afficheur 
+<img width="881" height="418" alt="image" src="https://github.com/user-attachments/assets/9b5ab2c7-94c2-4072-8bd7-a9ea4d3efc7f" />
+
+### HCSR04
+<img width="861" height="535" alt="image" src="https://github.com/user-attachments/assets/198b8e75-7cba-41ca-8bde-d8dec39241c8" />
 
 ## teste fait au préalable : 
 
