@@ -12,4 +12,4 @@ liens vers le cahier des charges.
 ## teste fait au préalable : 
 
 ## idées supplémentaires. 
-nous avons eu l'idée de faire une [boite](url) pour améliorer le design du projet. les composant seront fixé a la boite et seront donc connectés a la PCB via des cable ou des fils de cuivre (encore a déterminer).
+nous avons eu l'idée de faire une [boite](https://github.com/Eliott-web/Made_in_china/wiki/mod%C3%A8le-3D) pour améliorer le design du projet. les composant seront fixé a la boite et seront donc connectés a la PCB via des cable ou des fils de cuivre (encore a déterminer).
