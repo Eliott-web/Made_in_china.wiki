@@ -22,7 +22,7 @@ liens vers le [cahier des charges](https://github.com/Eliott-web/Made_in_china/w
 
 ## circuit imprimé et cablage : 
 ### PCB
-Pour les câblages de la PCB, nous avions commencé à faire des tests, surtout sur le capteur de distance et l'écran LCD. Mais après s'être rendu compte que de nombreux câblages et codes étaient disponibles dans les slides du cours, nous avons préféré utiliser ceux du cours. Nous n'avons donc pas testé les câblages mais ils sont sûrs et nous avons fait attention à les respecter.
+Pour les câblages de la PCB, nous avions commencé à faire des tests, surtout sur le capteur de distance et l'écran LCD. Mais après s'être rendu compte que de nombreux câblages et codes étaient disponibles dans les slides du cours, nous avons préféré utiliser ceux du cours. Nous n'avons donc pas testé les câblages mais ils sont sûrs et nous avons fait attention à les respecter.  
 <img width="785" height="856" alt="image" src="https://github.com/user-attachments/assets/8d10c088-acfe-419d-92d0-5e0ef6ddead6" />
 
 ### Ecran LCD
