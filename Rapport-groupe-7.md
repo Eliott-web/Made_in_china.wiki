@@ -49,4 +49,4 @@ Nous sommes parvenus à afficher des distances en cm entre le capteur et des obj
 ***
 
 ## idées supplémentaires. 
-Nous avons eu l'idée de faire une [boîte] (https://github.com/Eliott-web/Made_in_china/wiki/mod%C3%A8le-3D) pour améliorer le design du projet. Les composants seront fixés à la boîte et seront donc connectés à la PCB via des câbles ou des fils de cuivre (encore à déterminer).
+Nous avons eu l'idée de faire une [boîte](https://github.com/Eliott-web/Made_in_china/wiki/mod%C3%A8le-3D) pour améliorer le design du projet. Les composants seront fixés à la boîte et seront donc connectés à la PCB via des câbles ou des fils de cuivre (encore à déterminer).
