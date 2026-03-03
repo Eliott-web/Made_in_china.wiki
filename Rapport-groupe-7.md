@@ -1,11 +1,15 @@
 # Rapport : 
 ## Objectif : 
-Notre groupe a pour objectif de faire un jeux 2 joueurs qui aura comme principe la perception des distances.  
-Le consepte est tres symple. Une distance sera afficher sur l'écran LCD, le premier joueur placera un objet a la distance qui lui semble a plus proche de ce qui lui a été indiqué du capteur de distance. ensuite, viens le tours du deuxième joureurs qui devras faire pareil. celui qui est le plus proche de la distance indiquée gagne un point.  
+Notre groupe a pour objectif de faire un jeu 2 joueurs qui aura comme principe la perception des distances.  
+Le concept est très simple. Une distance sera affichée sur l'écran LCD, le premier joueur placera un objet à la distance qui lui semble la plus proche de ce qui lui a été indiqué du capteur de distance. Ensuite, vient le tour du deuxième joueur qui devra faire pareil. Celui qui est le plus proche de la distance indiquée gagne un point.  
 Le but étant d'avoir plus de points que le joueur adverse.
+
+***
 
 ## Cahier des charge : 
 liens vers le [cahier des charges](https://github.com/Eliott-web/Made_in_china/wiki/cdc).
+
+***
 
 ## circuit imprimé et cablage : 
 ### PCB
@@ -21,7 +25,19 @@ Pour les câblages de la PCB, nous avions commencé à faire des tests, surtout 
 ### HCSR04
 <img width="861" height="535" alt="image" src="https://github.com/user-attachments/assets/198b8e75-7cba-41ca-8bde-d8dec39241c8" />
 
+***
+
 ## teste fait au préalable : 
+Comme dit plus tôt, les seuls tests effectués étaient l'écran LCD et le HCSR04. Et cela dans le but de se familiariser avec le matériel.  
+Cependant, nous sommes parvenus à faire des choses malgré le manque de preuve.
+
+### Ecran LCD : 
+Nous sommes parvenus à afficher du texte sur l'écran et à le changer après quelques secondes. 
+
+### HCSR04 : 
+Nous sommes parvenus à afficher des distances en cm entre le capteur et des objets.
+
+***
 
 ## idées supplémentaires. 
-nous avons eu l'idée de faire une [boite](https://github.com/Eliott-web/Made_in_china/wiki/mod%C3%A8le-3D) pour améliorer le design du projet. les composant seront fixé a la boite et seront donc connectés a la PCB via des cable ou des fils de cuivre (encore a déterminer).
+Nous avons eu l'idée de faire une [boîte] (https://github.com/Eliott-web/Made_in_china/wiki/mod%C3%A8le-3D) pour améliorer le design du projet. Les composants seront fixés à la boîte et seront donc connectés à la PCB via des câbles ou des fils de cuivre (encore à déterminer).
