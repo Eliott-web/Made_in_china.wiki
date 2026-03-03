@@ -1,4 +1,13 @@
 # Rapport : 
+## Membres du groupe :
+* Rayan
+* Noah
+* Isma
+* William
+* Eliott
+
+***
+
 ## Objectif : 
 Notre groupe a pour objectif de faire un jeu 2 joueurs qui aura comme principe la perception des distances.  
 Le concept est très simple. Une distance sera affichée sur l'écran LCD, le premier joueur placera un objet à la distance qui lui semble la plus proche de ce qui lui a été indiqué du capteur de distance. Ensuite, vient le tour du deuxième joueur qui devra faire pareil. Celui qui est le plus proche de la distance indiquée gagne un point.  
